@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Day {{ '%02d' % day.day }}｜{{ day.title }}</title>
+  <link rel="stylesheet" href="../assets/style.css?v={{ asset_version }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="nav-btn" href="../index.html">← 目录</a>
+      <div class="nav-center">
+        Day {{ '%02d' % day.day }} / {{ total_days }}
+        <span class="nav-sub">{{ day.unlock_date }} · {{ day.city_tag }}</span>
+      </div>
+      <button type="button" class="nav-btn" id="open-drawer-btn">☰ 往期切换</button>
+    </div>
+  </header>
+
+  <!-- Slide-over History Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="history-drawer" aria-label="往期课程切换">
+    <div class="drawer-head">
+      <span>📚 已解锁课程（{{ unlocked_days|length }}/{{ total_days }}）</span>
+      <button type="button" class="btn btn-outline btn-sm" id="close-drawer-btn">关闭</button>
+    </div>
+    <div class="drawer-list">
+      {% for d in unlocked_days|reverse %}
+      <a class="drawer-item {% if d.day == day.day %}current{% endif %}"
+         href="day-{{ '%02d' % d.day }}.html"
+         data-day="{{ d.day }}">
+        <div>
+          <div style="font-weight:700;">Day {{ '%02d' % d.day }} · {{ d.unlock_date }}</div>
+          <div class="muted-note">{{ d.title }}</div>
+        </div>
+        <span class="js-drawer-status"></span>
+      </a>
+      {% endfor %}
+    </div>
+  </aside>
+
+  <main class="container" id="day-root" data-day="{{ day.day }}">
+    <!-- Header Summary -->
+    <section class="card">
+      <div class="badges" style="margin-bottom:8px;">
+        <span class="badge badge-primary">{{ day.week_title }}</span>
+        <span class="badge badge-accent">{{ day.difficulty }}</span>
+        <span class="badge badge-daily">{{ day.category }}</span>
+      </div>
+      <h1 style="margin:0 0 8px;font-size:21px;line-height:1.35;">{{ day.title }}</h1>
+      <p style="margin:0;color:var(--text-muted);font-size:14.5px;">{{ day.summary }}</p>
+    </section>
+
+    <!-- MODULE 1: Listening -->
+    <section class="card">
+      <div class="module-head">
+        <h2 class="module-title">🎧 模块 1｜场景听力盲听</h2>
+        <span class="module-time">{{ day.listening.duration_hint }}</span>
+      </div>
+      <div class="context-box">
+        <strong>场景：{{ day.listening.title }}</strong><br />
+        {{ day.listening.context }}
+      </div>
+
+      <div class="player-box">
+        <audio id="dialogue-audio"
+               preload="metadata"
+               src="../audio/day-{{ '%02d' % day.day }}/dialogue.mp3"
+               data-fallback-text="{{ dialogue_fallback_text|e }}"></audio>
+        <div class="player-controls">
+          <button type="button" class="btn btn-primary" id="dlg-play-btn">▶ 播放对话</button>
+          <button type="button" class="btn btn-outline btn-sm" id="dlg-back-btn">↺ -5秒</button>
+          <div class="speed-group" role="group" aria-label="语速切换">
+            <button type="button" class="speed-btn active js-dlg-speed" data-rate="1.0">1.0x</button>
+            <button type="button" class="speed-btn js-dlg-speed" data-rate="0.8">0.8x</button>
+          </div>
+        </div>
+        <div class="scrub-row">
+          <span id="dlg-cur">00:00</span>
+          <input type="range" id="dlg-seek" min="0" max="100" value="0" aria-label="音频进度条" />
+          <span id="dlg-dur">00:00</span>
+        </div>
+        <p class="blind-tip">💡 盲听建议：字幕默认隐藏，先听 1–2 遍再做下方抓关键词选择题。</p>
+      </div>
+
+      {% for q in day.listening.questions %}
+      <div class="quiz-item" data-qid="{{ q.id }}" data-answer="{{ q.answer_index }}">
+        <p class="quiz-q">{{ loop.index }}. {{ q.question_zh }}</p>
+        {% for opt in q.options %}
+        <button type="button" class="quiz-opt">{{ ['A', 'B', 'C', 'D'][loop.index0] }}. {{ opt }}</button>
+        {% endfor %}
+        <div class="quiz-explain hidden">📌 解析：{{ q.explanation_zh }}</div>
+      </div>
+      {% endfor %}
+
+      <button type="button" class="btn btn-soft" id="toggle-transcript-btn" style="width:100%;margin-top:6px;">
+        👁 展开中英双语字幕 &amp; 重点词
+      </button>
+
+      <div class="transcript-box hidden" id="transcript-box">
+        <h3 class="section-sub" style="margin-top:0;">🗣️ 对话原文（点击可单句精听）</h3>
+        {% for turn in dialogue_turns %}
+        <div class="dialogue-turn">
+          <div class="turn-head">
+            <span>{{ turn.speaker_label }}</span>
+            <button type="button"
+                    class="btn btn-outline btn-sm js-play-turn"
+                    data-start="{{ turn.start_sec }}"
+                    data-end="{{ turn.end_sec }}"
+                    data-text="{{ turn.en|e }}">▶ 听这句</button>
+          </div>
+          <p class="turn-en">{{ turn.en }}</p>
+          <p class="turn-zh">{{ turn.zh }}</p>
+        </div>
+        {% endfor %}
+
+        <h3 class="section-sub">🔑 重点词汇与防坑表达</h3>
+        <div class="vocab-grid">
+          {% for v in day.listening.key_vocab %}
+          <div class="vocab-card">
+            <div>
+              <span class="vocab-word">{{ v.word }}</span>
+              <span class="vocab-phonetic">{{ v.phonetic }}</span>
+            </div>
+            <div style="font-size:14px;font-weight:600;margin:2px 0;">{{ v.meaning_zh }}</div>
+            <div class="muted-note">💡 {{ v.tip_zh }}</div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 2: Phrases -->
+    <section class="card">
+      <div class="module-head">
+        <h2 class="module-title">💬 模块 2｜日用 &amp; 商用高频句</h2>
+        <span class="module-time">约 4 分钟</span>
+      </div>
+
+      {% set daily_phrases = day.phrases | selectattr('type', 'equalto', 'daily') | list %}
+      {% set business_phrases = day.phrases | selectattr('type', 'equalto', 'business') | list %}
+
+      {% if daily_phrases %}
+      <div class="section-sub"><span class="badge badge-daily">🏠 日用生存高频句</span></div>
+      {% for p in daily_phrases %}
+      <div class="phrase-card"
+           data-pid="{{ p.id }}"
+           data-ptype="{{ p.type }}"
+           data-en="{{ p.en|e }}"
+           data-zh="{{ p.zh|e }}"
+           data-tip="{{ p.tip|e }}"
+           data-audio-rel="audio/day-{{ '%02d' % day.day }}/phrase_{{ p.id }}.mp3"
+           data-audio-src="../audio/day-{{ '%02d' % day.day }}/phrase_{{ p.id }}.mp3">
+        <div class="phrase-top">
+          <span class="badge badge-daily">日用</span>
+        </div>
+        <div class="phrase-en">{{ p.en }}</div>
+        <div class="phrase-zh">{{ p.zh }}</div>
+        <div class="phrase-tip">💡 {{ p.tip }}</div>
+        <div class="phrase-actions">
+          <button type="button" class="btn btn-soft btn-sm js-clip-play">▶ 播放原声</button>
+          <button type="button" class="btn btn-outline btn-sm fav-btn js-fav-toggle">☆ 收藏</button>
+        </div>
+      </div>
+      {% endfor %}
+      {% endif %}
+
+      {% if business_phrases %}
+      <div class="section-sub"><span class="badge badge-business">💼 商用实战高频句</span></div>
+      {% for p in business_phrases %}
+      <div class="phrase-card"
+           data-pid="{{ p.id }}"
+           data-ptype="{{ p.type }}"
+           data-en="{{ p.en|e }}"
+           data-zh="{{ p.zh|e }}"
+           data-tip="{{ p.tip|e }}"
+           data-audio-rel="audio/day-{{ '%02d' % day.day }}/phrase_{{ p.id }}.mp3"
+           data-audio-src="../audio/day-{{ '%02d' % day.day }}/phrase_{{ p.id }}.mp3">
+        <div class="phrase-top">
+          <span class="badge badge-business">商用</span>
+        </div>
+        <div class="phrase-en">{{ p.en }}</div>
+        <div class="phrase-zh">{{ p.zh }}</div>
+        <div class="phrase-tip">💡 {{ p.tip }}</div>
+        <div class="phrase-actions">
+          <button type="button" class="btn btn-soft btn-sm js-clip-play">▶ 播放原声</button>
+          <button type="button" class="btn btn-outline btn-sm fav-btn js-fav-toggle">☆ 收藏</button>
+        </div>
+      </div>
+      {% endfor %}
+      {% endif %}
+    </section>
+
+    <!-- MODULE 3: Shadowing + 3s Quick Response -->
+    <section class="card">
+      <div class="module-head">
+        <h2 class="module-title">🎙️ 模块 3｜跟读 + 3 秒快问快答</h2>
+        <span class="module-time">约 5 分钟</span>
+      </div>
+
+      <div class="section-sub">Part A｜影子跟读（本地录音自测对比）</div>
+      {% for s in day.speaking.shadowing %}
+      <div class="shadow-card"
+           data-en="{{ s.en|e }}"
+           data-audio-src="../audio/day-{{ '%02d' % day.day }}/shadow_{{ s.id }}.mp3">
+        <div class="phrase-en" style="margin-top:0;">{{ s.en }}</div>
+        <div class="phrase-zh">{{ s.zh }}</div>
+        <div class="muted-note">🎯 发音要点：{{ s.focus_tip }}</div>
+
+        <div class="recorder-row">
+          <button type="button" class="btn btn-soft btn-sm js-clip-play">▶ 听原声</button>
+          <span class="js-rec-controls" style="display:inline-flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm rec-btn js-rec-btn">🎙 录音跟读</button>
+            <button type="button" class="btn btn-primary btn-sm hidden js-rec-replay">▶ 回放我的发音</button>
+          </span>
+        </div>
+        <div class="muted-note js-rec-status" style="margin-top:6px;"></div>
+        <div class="muted-note hidden js-rec-fallback" style="margin-top:6px;">
+          当前浏览器不支持本地录音，可直接播放原声跟读对比。
+        </div>
+      </div>
+      {% endfor %}
+
+      <div class="section-sub">Part B｜实战 3 秒快问快答</div>
+      {% for qr in day.speaking.quick_response %}
+      <div class="qr-card"
+           data-prompt-src="../audio/day-{{ '%02d' % day.day }}/qr_{{ qr.id }}_prompt.mp3"
+           data-prompt-en="{{ qr.prompt_en|e }}"
+           data-ans-src="../audio/day-{{ '%02d' % day.day }}/qr_{{ qr.id }}_ans.mp3"
+           data-ans-en="{{ qr.recommended_answer_en|e }}">
+        <div class="badges" style="margin-bottom:8px;">
+          <span class="badge badge-accent">发问角色：{{ qr.role }}</span>
+        </div>
+
+        <div class="phrase-actions" style="margin-top:0;flex-wrap:wrap;">
+          <button type="button" class="btn btn-accent btn-sm js-qr-start">🎯 开始模拟发问</button>
+          <button type="button" class="btn btn-outline btn-sm js-qr-show-prompt">👀 显示问题文字</button>
+        </div>
+
+        <div class="context-box hidden js-qr-prompt-text" style="margin-top:10px;margin-bottom:0;">
+          <strong>{{ qr.prompt_en }}</strong><br />
+          <span class="muted-note">{{ qr.prompt_zh }}</span>
+        </div>
+
+        <div class="countdown-banner hidden js-qr-countdown"></div>
+
+        <button type="button" class="btn btn-outline btn-sm js-qr-flip" style="width:100%;margin-top:10px;">
+          🔄 翻卡看推荐回答
+        </button>
+
+        <div class="qr-answer-box hidden js-qr-answer">
+          <div style="font-weight:800;font-size:15.5px;color:#065f46;">{{ qr.recommended_answer_en }}</div>
+          <div style="font-size:13.5px;color:#047857;margin:4px 0 8px;">{{ qr.recommended_answer_zh }}</div>
+          <button type="button" class="btn btn-soft btn-sm js-qr-ans-play">▶ 听示范回答</button>
+
+          {% if qr.alternatives %}
+          <div class="alt-box">
+            <strong>其他地道表达：</strong>
+            {% for alt in qr.alternatives %}
+            <div style="margin-top:4px;">
+              • <strong>{{ alt.en }}</strong><br />
+              <span class="muted-note">{{ alt.zh }}</span>
+            </div>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </section>
+
+    <!-- MODULE 4: Accent Drill + Check-in -->
+    <section class="card">
+      <div class="module-head">
+        <h2 class="module-title">🌏 模块 4｜口音脱敏与每日打卡</h2>
+        <span class="module-time">约 2 分钟</span>
+      </div>
+
+      {% for ac in day.accent_drill %}
+      <div class="accent-card"
+           data-audio-src="../audio/day-{{ '%02d' % day.day }}/accent_{{ ac.id }}.mp3"
+           data-en="{{ ac.en|e }}"
+           style="margin-bottom:14px;">
+        <div class="badges" style="margin-bottom:8px;">
+          <span class="badge badge-primary">{{ ac.accent_label }}</span>
+        </div>
+
+        <div class="player-controls" style="margin-bottom:10px;">
+          <button type="button" class="btn btn-primary btn-sm js-clip-play">▶ 播放口音语音</button>
+          <button type="button" class="btn btn-outline btn-sm js-accent-slow">0.8x 慢速</button>
+        </div>
+
+        <div class="quiz-item" data-qid="{{ ac.id }}" data-answer="{{ ac.answer_index }}">
+          <p class="quiz-q">{{ ac.question_zh }}</p>
+          {% for opt in ac.options %}
+          <button type="button" class="quiz-opt">{{ ['A', 'B', 'C', 'D'][loop.index0] }}. {{ opt }}</button>
+          {% endfor %}
+          <div class="quiz-explain hidden">📌 口音解析：{{ ac.pronunciation_note }}</div>
+        </div>
+
+        <button type="button" class="btn btn-soft btn-sm js-accent-toggle" style="width:100%;">
+          👁 查看原文与口音解析
+        </button>
+        <div class="context-box hidden js-accent-note" style="margin-top:8px;margin-bottom:0;">
+          <div style="font-weight:700;">{{ ac.en }}</div>
+          <div class="muted-note" style="margin:4px 0;">{{ ac.zh }}</div>
+          <div style="font-size:13px;color:var(--accent);">💡 {{ ac.pronunciation_note }}</div>
+        </div>
+      </div>
+      {% endfor %}
+    </section>
+
+    <!-- Check-in -->
+    <section class="card checkin-card">
+      <h2 style="margin:0 0 6px;font-size:18px;">🏁 今日 15 分钟任务收官</h2>
+      <p class="muted-note" id="checkin-status" style="margin:0 0 12px;"></p>
+      <button type="button" class="btn btn-primary checkin-btn" id="checkin-btn">
+        ✅ 完成今日 15 分钟训练（打卡）
+      </button>
+
+      <div class="footer-nav">
+        {% if prev_day %}
+        <a class="btn btn-outline btn-sm" href="day-{{ '%02d' % prev_day.day }}.html">← Day {{ '%02d' % prev_day.day }}</a>
+        {% else %}
+        <a class="btn btn-outline btn-sm" href="../index.html">← 返回目录</a>
+        {% endif %}
+        {% if next_day %}
+        <a class="btn btn-soft btn-sm" href="day-{{ '%02d' % next_day.day }}.html">下一课 Day {{ '%02d' % next_day.day }} →</a>
+        {% else %}
+        <a class="btn btn-soft btn-sm" href="../index.html">返回总目录</a>
+        {% endif %}
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/app.js?v={{ asset_version }}"></script>
+</body>
+</html>

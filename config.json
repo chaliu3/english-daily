@@ -1,0 +1,21 @@
+{
+  "project_name": "30 天出行英语每日实战训练",
+  "start_date": "2026-12-09",
+  "total_days": 30,
+  "curriculum_path": "data/curriculum.json",
+  "output_dir": "docs",
+  "git_auto_push": true,
+  "git_remote": "origin",
+  "git_branch": "main",
+  "voices": {
+    "learner": "en-US-AndrewNeural",
+    "host_us": "en-US-JennyNeural",
+    "host_us_male": "en-US-GuyNeural",
+    "host_gb": "en-GB-SoniaNeural",
+    "host_gb_male": "en-GB-RyanNeural",
+    "host_ph": "en-PH-RosaNeural",
+    "host_ph_male": "en-PH-JamesNeural",
+    "host_sg": "en-SG-LunaNeural",
+    "host_sg_male": "en-SG-WayneNeural"
+  }
+}

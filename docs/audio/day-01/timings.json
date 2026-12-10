@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "speaker_label": "Check-in Agent",
+    "en": "Good morning! Where are you flying to today? May I see your passport and onward ticket, please?",
+    "zh": "早上好！您今天飞往哪里？请出示您的护照和续程/返程机票。",
+    "start_sec": 0.0,
+    "end_sec": 7.464
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Morning. I'm heading to Manila first, then connecting to Ho Chi Minh City on Friday. Here's my passport and itinerary.",
+    "zh": "早上好。我先飞马尼拉，周五再转去胡志明市。这是我的护照和行程单。",
+    "start_sec": 7.8,
+    "end_sec": 15.216
+  },
+  {
+    "speaker": "agent",
+    "speaker_label": "Check-in Agent",
+    "en": "Thank you. How many bags are you checking in today? Do you have any power banks or lithium batteries inside?",
+    "zh": "谢谢。您今天托运几件行李？里面有充电宝或锂电池吗？",
+    "start_sec": 15.552,
+    "end_sec": 23.448
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Just one suitcase to check in. My power bank and laptop are in my carry-on backpack.",
+    "zh": "只托运一个行李箱。充电宝和笔记本电脑都放在随身背包里。",
+    "start_sec": 23.784,
+    "end_sec": 29.136
+  },
+  {
+    "speaker": "agent",
+    "speaker_label": "Check-in Agent",
+    "en": "Perfect. Also, since you're landing at Terminal 3 in Manila, do you need an aisle seat near the front for a faster exit?",
+    "zh": "太好了。另外您将在马尼拉 T3 航站楼降落，需要前排靠过道的座位以便快速下机吗？",
+    "start_sec": 29.472,
+    "end_sec": 37.968
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Yes, an aisle seat near the front would be great—I have a client pickup right after immigration.",
+    "zh": "是的，前排靠过道最好，我过完海关就有客户来接。",
+    "start_sec": 38.304,
+    "end_sec": 44.016
+  },
+  {
+    "speaker": "agent",
+    "speaker_label": "Check-in Agent",
+    "en": "Got it. You're in seat 14C. Boarding starts at Gate 28 at 9:15, and please have your Philippines eTravel QR code ready before boarding.",
+    "zh": "好的，座位是 14C。9:15 在 28 号登机口开始登机，登机前请提前准备好菲律宾 eTravel 二维码。",
+    "start_sec": 44.352,
+    "end_sec": 55.872
+  }
+]
