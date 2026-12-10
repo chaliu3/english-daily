@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "officer",
+    "speaker_label": "Immigration Officer",
+    "en": "Next, please. Passport and arrival card. What is the purpose of your visit?",
+    "zh": "下一位，请出示护照和入境卡。您此次来访的目的是什么？",
+    "start_sec": 0.0,
+    "end_sec": 7.152
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "I'm here for short-term business meetings with our local partners, and a couple of days of sightseeing.",
+    "zh": "我来参加几场与本地合作伙伴的短期商务会议，顺便观光一两天。",
+    "start_sec": 7.488,
+    "end_sec": 12.888
+  },
+  {
+    "speaker": "officer",
+    "speaker_label": "Immigration Officer",
+    "en": "How long will you be staying, and where will you stay?",
+    "zh": "您打算停留多久？住在哪里？",
+    "start_sec": 13.224,
+    "end_sec": 16.896
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Four days. I'm staying at the Shangri-La in BGC. Here is my hotel booking and return ticket.",
+    "zh": "待四天，住在 BGC 的香格里拉酒店。这是我的酒店预订单和返程机票。",
+    "start_sec": 17.232,
+    "end_sec": 23.448
+  },
+  {
+    "speaker": "officer",
+    "speaker_label": "Immigration Officer",
+    "en": "Are you carrying any commercial samples or cash over ten thousand US dollars?",
+    "zh": "您有携带商业样品或超过一万美元的现金吗？",
+    "start_sec": 23.784,
+    "end_sec": 29.112
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "No, just personal items, my laptop, and some printed brochures. Nothing to declare.",
+    "zh": "没有，只有个人物品、一台笔记本电脑和几本宣传册，没有需要申报的物品。",
+    "start_sec": 29.448,
+    "end_sec": 35.52
+  },
+  {
+    "speaker": "officer",
+    "speaker_label": "Immigration Officer",
+    "en": "Alright, please look at the camera and place your four right fingers on the scanner.",
+    "zh": "好的，请看摄像头，并将右手四指放在指纹采集器上。",
+    "start_sec": 35.856,
+    "end_sec": 41.136
+  }
+]

@@ -32,13 +32,15 @@ yinyulianxiauto/
    ```powershell
    .\.venv\Scripts\python.exe scripts\preview_lan.py
    ```
-3. **绑定 GitHub Pages 仓库（首次配置）**：
+3. **绑定 GitHub Pages 仓库并登录推送（首次配置）**：
    ```powershell
-   powershell -ExecutionPolicy Bypass -File scripts\setup_github.ps1 -RepoUrl "https://github.com/chaliu3/english-daily.git"
+   powershell -ExecutionPolicy Bypass -File scripts\login_and_push.ps1
    ```
+   按提示粘贴一次 GitHub Personal Access Token（保存进 Windows 凭据管理器，后续每日 10:00 自动静默推送不再询问密码）。
    推送后在 GitHub 仓库 `Settings -> Pages` 设置：
    - Source：`Deploy from a branch`
    - Branch：`main`，目录：`/docs`
+   手机固定收藏地址：`https://chaliu3.github.io/english-daily/`
 4. **注册 Windows 每日 10:00 定时任务（含开机补跑）**：
    ```powershell
    powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1
