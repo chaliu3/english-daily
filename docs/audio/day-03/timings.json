@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "clerk",
+    "speaker_label": "SIM Booth Staff",
+    "en": "Hi there! Looking for a local SIM card? We have seven-day and fifteen-day unlimited data plans.",
+    "zh": "您好！需要办本地电话卡吗？我们有 7 天和 15 天的不限流量套餐。",
+    "start_sec": 0.0,
+    "end_sec": 8.904
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Yes, please. I'll be here for five days. Does it support eSIM, or only physical SIM?",
+    "zh": "是的。我在这里待五天。支持 eSIM 吗，还是只有实体卡？",
+    "start_sec": 9.24,
+    "end_sec": 15.504
+  },
+  {
+    "speaker": "clerk",
+    "speaker_label": "SIM Booth Staff",
+    "en": "Both! For five days, the seven-day plan with 5GB per day and local calls is two hundred thousand dong.",
+    "zh": "都可以！待五天的话，7 天套餐每天 5GB 外加本地通话一共是 20 万越南盾。",
+    "start_sec": 15.84,
+    "end_sec": 24.888
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Sounds good, I'll take the physical SIM. Could you help me install and activate it right here?",
+    "zh": "不错，我要实体卡。能麻烦您帮我当场装好并激活吗？",
+    "start_sec": 25.224,
+    "end_sec": 30.504
+  },
+  {
+    "speaker": "clerk",
+    "speaker_label": "SIM Booth Staff",
+    "en": "Sure, give me a second. Your data is working now—do you need to exchange any small bills?",
+    "zh": "没问题，稍等。现在网络通了——您还需要换一些小面额现金吗？",
+    "start_sec": 30.84,
+    "end_sec": 39.072
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Yes, could I change one hundred US dollars into smaller notes? Also, where is Exit Gate 2? My driver is waiting there.",
+    "zh": "要的，能把 100 美元换成小面额钞票吗？另外请问 2 号出口在哪里？我的司机在那里等我。",
+    "start_sec": 39.408,
+    "end_sec": 47.304
+  }
+]
