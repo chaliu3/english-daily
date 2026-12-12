@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Excuse me, my checked suitcase didn't come out on carousel 4. Here is my baggage claim tag.",
+    "zh": "打扰一下，我的托运行李箱没有从 4 号转盘出来。这是我的行李托运凭证。",
+    "start_sec": 0.0,
+    "end_sec": 5.736
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Baggage Agent",
+    "en": "Let me check the system for you, sir. Yes, I see it was held back at the transfer airport and will arrive on the evening flight.",
+    "zh": "先生，我帮您在系统里查一下。是的，它滞留在中转机场了，会搭今晚的航班送到。",
+    "start_sec": 6.072,
+    "end_sec": 15.528
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Can you deliver it directly to my hotel tonight? I have a morning meeting tomorrow.",
+    "zh": "今晚能直接送到我酒店吗？我明天早上还有个会议。",
+    "start_sec": 15.864,
+    "end_sec": 20.328
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Baggage Agent",
+    "en": "Certainly. Please fill in your hotel address and local phone number on this Property Irregularity Report.",
+    "zh": "当然可以。请在这份行李异常报告表上填写您的酒店地址和本地联系电话。",
+    "start_sec": 20.664,
+    "end_sec": 28.512
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Do you provide any overnight kit or reimbursement for basic essentials like a shirt and toiletries?",
+    "zh": "航司提供过夜应急包，或者报销买衬衫和洗漱用品的基本费用吗？",
+    "start_sec": 28.848,
+    "end_sec": 34.584
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Baggage Agent",
+    "en": "Here is a basic amenity kit, and please keep your receipts—we reimburse essential clothing up to fifty dollars.",
+    "zh": "这里有一份基础洗漱包；请保留小票，必需换洗衣物我们可以报销最多 50 美元。",
+    "start_sec": 34.92,
+    "end_sec": 42.888
+  }
+]
