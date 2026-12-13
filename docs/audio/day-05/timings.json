@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Excuse me, does the ticket machine take notes, or only coins? I need one ticket to Asok.",
+    "zh": "打扰一下，自助售票机收纸币还是只收硬币？我要买一张去 Asok 站的票。",
+    "start_sec": 0.0,
+    "end_sec": 6.0
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "BTS Staff",
+    "en": "That machine takes coins only, but you can buy the card right here at my counter. Forty-seven baht, please.",
+    "zh": "那台机器只收硬币，但您可以直接在我窗口买票。请付 47 泰铢。",
+    "start_sec": 6.336,
+    "end_sec": 15.072
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Thanks. By the way, which platform goes toward Asok, and which exit leads to Exchange Tower?",
+    "zh": "谢谢。顺便问下，去 Asok 方向坐哪个站台？哪个出口通往 Exchange Tower 大厦？",
+    "start_sec": 15.408,
+    "end_sec": 21.36
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "BTS Staff",
+    "en": "Take Platform 1 toward Kheha—it's four stops from here. At Asok, take Exit 6 via the skywalk directly into the building.",
+    "zh": "坐往 Kheha 方向的 1 号站台，从这里坐四站。到了 Asok 走 6 号口天桥直接连进大楼。",
+    "start_sec": 21.696,
+    "end_sec": 31.776
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Super helpful! Oh, can I tap my Visa credit card at the gate, or do I need a Rabbit Card?",
+    "zh": "太有用了！对了，闸机能直接刷 Visa 信用卡吗，还是需要买兔子卡？",
+    "start_sec": 32.112,
+    "end_sec": 38.232
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "BTS Staff",
+    "en": "MRT accepts Visa contactless, while BTS still uses Rabbit Card or single-journey tickets.",
+    "zh": "MRT 地铁可以直接刷 Visa 感应卡，而 BTS 轻轨还是用兔子卡或单程票。",
+    "start_sec": 38.568,
+    "end_sec": 45.936
+  }
+]
