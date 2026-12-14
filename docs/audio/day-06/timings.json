@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "pharmacist",
+    "speaker_label": "Pharmacist",
+    "en": "Hello, how can I help you today? Looking for any specific medicine?",
+    "zh": "您好，有什么可以帮您？在找什么特定的药吗？",
+    "start_sec": 0.0,
+    "end_sec": 5.376
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Yes, I've had an upset stomach and mild diarrhea since this afternoon, probably from iced drinks.",
+    "zh": "是的，从今天下午开始有点胃不舒服和轻微腹泻，可能是喝了加冰饮料。",
+    "start_sec": 5.712,
+    "end_sec": 11.712
+  },
+  {
+    "speaker": "pharmacist",
+    "speaker_label": "Pharmacist",
+    "en": "Do you have a fever or any drug allergies?",
+    "zh": "您有发烧或者药物过敏史吗？",
+    "start_sec": 12.048,
+    "end_sec": 15.144
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "No fever and no allergies. I also have a big presentation tomorrow, so I'd prefer something non-drowsy.",
+    "zh": "没发烧，也没有过敏。我明天还有个重要演讲，所以希望能买不犯困的药。",
+    "start_sec": 15.48,
+    "end_sec": 22.032
+  },
+  {
+    "speaker": "pharmacist",
+    "speaker_label": "Pharmacist",
+    "en": "Understood. Take these electrolyte packets with bottled water, plus one tablet after meals. They won't make you sleepy.",
+    "zh": "明白。把这几袋电解质冲剂兑瓶装水喝，外加饭后吃一片药片。不会让您犯困。",
+    "start_sec": 22.368,
+    "end_sec": 30.864
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Thank you. Do you also sell travel power adapters here, or should I check the 7-Eleven next door?",
+    "zh": "谢谢。你们这里卖转换插头吗，还是去隔壁 7-Eleven 买？",
+    "start_sec": 31.2,
+    "end_sec": 37.152
+  }
+]
