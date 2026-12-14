@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "local",
+    "speaker_label": "Manila Staff / Colleague",
+    "en": "Good morning, Ma'am/Sir! For a while lang po—kindly scan this QR code for your visitor badge and leave one valid ID.",
+    "zh": "早上好先生/女士！请稍等一下哦——请扫一下这个二维码领访客牌，并暂留一张有效身份证件。",
+    "start_sec": 0.0,
+    "end_sec": 9.672
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Sure, here is my passport copy—Wait, do you accept a driver's license or company ID so I can keep my passport with me?",
+    "zh": "好的，这儿有护照复印件——等等，能押驾照或公司工牌吗？我想把护照带在身上。",
+    "start_sec": 10.008,
+    "end_sec": 18.0
+  },
+  {
+    "speaker": "local",
+    "speaker_label": "Manila Staff / Colleague",
+    "en": "Yes, Sir, company ID with photo is fine! Kindly tap your pass at Turnstile 3 and take the high-zone elevator to the 24th floor.",
+    "zh": "可以的先生，带照片的工牌就行！请在 3 号闸机刷卡，坐高区电梯上 24 楼。",
+    "start_sec": 18.336,
+    "end_sec": 29.064
+  },
+  {
+    "speaker": "local",
+    "speaker_label": "Manila Staff / Colleague",
+    "en": "(In the meeting) Hi Alex, actually we already endorsed your proposal to our procurement team, and they'll revert by Friday.",
+    "zh": "（会议中）嗨 Alex，其实我们已经把您的方案转呈给采购团队了，他们周五前会回复。",
+    "start_sec": 29.4,
+    "end_sec": 37.92
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Awesome, appreciate you moving that forward! Also, is the coffee shop downstairs still open past 6 PM?",
+    "zh": "太棒了，感谢帮我们推进！对了，楼下咖啡厅晚上 6 点后还开吗？",
+    "start_sec": 38.256,
+    "end_sec": 45.096
+  },
+  {
+    "speaker": "local",
+    "speaker_label": "Manila Staff / Colleague",
+    "en": "Yes, until 9 PM! Though around 5:30 it gets super crowded because everyone waits out the rush hour.",
+    "zh": "开着呢，开到晚上 9 点！不过 5 点半左右人超多，因为大家都在等避开晚高峰。",
+    "start_sec": 45.432,
+    "end_sec": 54.216
+  }
+]

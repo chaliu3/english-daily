@@ -26,7 +26,8 @@
       <button type="button" class="btn btn-outline btn-sm" id="close-drawer-btn">关闭</button>
     </div>
     <div class="drawer-list">
-      {% for d in unlocked_days|reverse %}
+      {% set drawer_days = unlocked_days if unlock_all else (unlocked_days|reverse) %}
+      {% for d in drawer_days %}
       <a class="drawer-item {% if d.day == day.day %}current{% endif %}"
          href="day-{{ '%02d' % d.day }}.html"
          data-day="{{ d.day }}">

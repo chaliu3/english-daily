@@ -322,6 +322,7 @@
           else if (mode === "done") show = isDone;
           else if (mode === "daily") show = cat.includes("日用");
           else if (mode === "business") show = cat.includes("商用");
+          else if (mode && mode.indexOf("week") === 0) show = card.dataset.week === mode.slice(4);
           card.classList.toggle("hidden", !show);
         });
       });

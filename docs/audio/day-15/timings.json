@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "client",
+    "speaker_label": "Elena (Client)",
+    "en": "Hi! You must be Alex. Welcome to Manila! I'm Elena, nice to finally meet you in person.",
+    "zh": "嗨！您一定就是 Alex 吧。欢迎来到马尼拉！我是 Elena，很高兴终于线下见面了。",
+    "start_sec": 0.0,
+    "end_sec": 9.384
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Elena, great to meet you in person too! Thanks so much for coming down to meet me. Here's my card.",
+    "zh": "Elena，也很高兴见到您本人！非常感谢还专程下楼接我。这是我的名片。",
+    "start_sec": 9.72,
+    "end_sec": 15.888
+  },
+  {
+    "speaker": "client",
+    "speaker_label": "Elena (Client)",
+    "en": "Thank you—and here's mine. How was your flight in? Did the traffic give you a hard time?",
+    "zh": "谢谢——这是我的名片。航班还顺利吗？路上堵车没折腾太久吧？",
+    "start_sec": 16.224,
+    "end_sec": 23.856
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "The flight was super smooth, and I left early so traffic wasn't bad at all. BGC looks super clean and vibrant!",
+    "zh": "航班很平稳，我提前出发的所以路上一点没堵。BGC 这边看着真是整洁又有活力！",
+    "start_sec": 24.192,
+    "end_sec": 31.344
+  },
+  {
+    "speaker": "client",
+    "speaker_label": "Elena (Client)",
+    "en": "Glad to hear that! Is this your first time visiting the Philippines, or have you been here before?",
+    "zh": "那就好！这是您第一次来菲律宾，还是以前来过？",
+    "start_sec": 31.68,
+    "end_sec": 38.976
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "My first time in Manila actually, though I've worked closely with teams here online. Can we grab a quick coffee before heading in, or go straight to the room?",
+    "zh": "马尼拉确实是第一次来，不过之前线上和本地团队合作不少。咱们直接去会议室还是先打杯水？",
+    "start_sec": 39.312,
+    "end_sec": 47.688
+  }
+]

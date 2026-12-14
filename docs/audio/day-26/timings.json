@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "staff",
+    "speaker_label": "Hotel Manager",
+    "en": "Sorry sir, your Visa card just came back as declined. Would you like to try tapping again or use another card?",
+    "zh": "先生抱歉，您的 Visa 卡刚才显示被拒了。要再试刷一次，还是换张卡？",
+    "start_sec": 0.0,
+    "end_sec": 7.896
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Ah, my bank probably flagged the overseas charge as unusual. Give me one minute to approve it in my banking app, or I have a backup Mastercard.",
+    "zh": "啊，可能是发卡行触发了境外交易风控。给我一分钟在手机银行点一下确认，不行我还有一张备用的万事达卡。",
+    "start_sec": 8.232,
+    "end_sec": 16.824
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Hotel Manager",
+    "en": "No rush at all—let's wait a moment. Oh, and you mentioned an extra charge earlier?",
+    "zh": "完全不急——咱们等一下。对了，您刚还提到一笔多出来的扣款？",
+    "start_sec": 17.16,
+    "end_sec": 23.448
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Yes, on my bank SMS I see two identical holds of 5,000 baht from check-in. Could you void the duplicate one and give me a cancellation slip?",
+    "zh": "是的，银行短信显示入住时扣了两笔一样的 5000 泰铢预授权。能帮我撤销重复的那笔，并给我一张撤销凭条吗？",
+    "start_sec": 23.784,
+    "end_sec": 32.328
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Hotel Manager",
+    "en": "Let me check our terminal log... You're right, the first tap timed out and still triggered a pending hold. I've voided it and here is the void slip.",
+    "zh": "我查下机器记录……您说得对，第一次刷超时但还是生成了一笔待入账冻结。我已经撤销了，这是撤销凭条。",
+    "start_sec": 32.664,
+    "end_sec": 42.696
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Thank you so much for sorting that out quickly!",
+    "zh": "太感谢这么快就帮我解决了！",
+    "start_sec": 43.032,
+    "end_sec": 45.696
+  }
+]

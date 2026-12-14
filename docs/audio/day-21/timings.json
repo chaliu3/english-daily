@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Nicha, thank you so much for hosting us these past two days—it's been super productive.",
+    "zh": "Nicha，非常感谢这两天的接待——收获非常大、沟通特别高效。",
+    "start_sec": 0.0,
+    "end_sec": 5.664
+  },
+  {
+    "speaker": "client",
+    "speaker_label": "Nicha (Client)",
+    "en": "Likewise! Having you on-site cleared up so many questions that were hard to solve over email.",
+    "zh": "我们也是！您亲临现场解决了很多发邮件一直说不清的问题。",
+    "start_sec": 6.0,
+    "end_sec": 12.192
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Agreed. On next steps: I'll email our updated proposal and timeline by next Tuesday, and your team will share the SKU list by Thursday.",
+    "zh": "同感。关于下一步：我下周二前把更新后的方案和时间表发过去，贵司团队周四前把 SKU 清单发我。",
+    "start_sec": 12.528,
+    "end_sec": 20.904
+  },
+  {
+    "speaker": "client",
+    "speaker_label": "Nicha (Client)",
+    "en": "Sounds like a plan. Let's schedule a quick 20-minute sync call the following Monday to finalize.",
+    "zh": "就这么定了。那再下一周的周一约个 20 分钟简短同步会敲定细节。",
+    "start_sec": 21.24,
+    "end_sec": 27.888
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Perfect, I'll send out the calendar invite right away. Oh, and we brought some Chinese tea for your office—just a small token of appreciation.",
+    "zh": "完美，我马上发日历会议邀请。对了，我们还带了点中国茶叶给办公室——一点小小谢意。",
+    "start_sec": 28.224,
+    "end_sec": 36.576
+  },
+  {
+    "speaker": "client",
+    "speaker_label": "Nicha (Client)",
+    "en": "How thoughtful of you! Safe travels to your next stop, and stay in touch on WhatsApp!",
+    "zh": "太有心了！祝下一站旅途平安，WhatsApp 保持联系！",
+    "start_sec": 36.912,
+    "end_sec": 42.672
+  }
+]

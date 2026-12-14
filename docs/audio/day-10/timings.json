@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "reception",
+    "speaker_label": "Front Desk",
+    "en": "Good afternoon! Welcome to Saigon Riverside Hotel. Checking in under your last name?",
+    "zh": "下午好！欢迎光临西贡河畔酒店。请问用您的姓氏办理入住吗？",
+    "start_sec": 0.0,
+    "end_sec": 7.056
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Yes, I booked a king room for four nights. Could I have a quiet room on a higher floor, away from the elevator?",
+    "zh": "是的，我订了四晚大床房。能帮我安排高楼层、远离电梯的安静房间吗？",
+    "start_sec": 7.392,
+    "end_sec": 13.944
+  },
+  {
+    "speaker": "reception",
+    "speaker_label": "Front Desk",
+    "en": "Certainly, I've put you in 1208. We just need a credit card for a two-million-dong incidental deposit—pre-authorization only, no charge.",
+    "zh": "没问题，帮您安排在 1208 房。请刷一张信用卡做 200 万越南盾的杂费押金预授权，只是冻结不会实际扣款。",
+    "start_sec": 14.28,
+    "end_sec": 24.432
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Got it. Does the rate include breakfast, and what's the earliest time it opens?",
+    "zh": "明白。房费含早餐吗？早餐最早几点开？",
+    "start_sec": 24.768,
+    "end_sec": 29.28
+  },
+  {
+    "speaker": "reception",
+    "speaker_label": "Front Desk",
+    "en": "Yes, breakfast is included from 6:30 to 10:00 AM on the second floor. Here's your key card.",
+    "zh": "包含的，早 6:30 到 10:00 在二楼用餐。这是您的房卡。",
+    "start_sec": 29.616,
+    "end_sec": 37.008
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "(Later on the phone) Hi Front Desk, sorry to trouble you, but the street noise and AC hum in 1208 are quite loud. Would it be possible to switch to a courtyard-facing room?",
+    "zh": "（稍后致电）您好前台，不好意思麻烦一下，1208 临街噪音和空调嗡嗡声比较大。能换成朝内院的房间吗？",
+    "start_sec": 37.344,
+    "end_sec": 48.0
+  }
+]

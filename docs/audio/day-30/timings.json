@@ -1,0 +1,42 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Excuse me, where is the VAT Refund customs inspection desk? I need to get my yellow P.P.10 forms stamped before check-in.",
+    "zh": "打扰一下，机场增值税退税海关查验台在哪里？值机托运前我得先把黄色 P.P.10 退税单盖章。",
+    "start_sec": 0.0,
+    "end_sec": 8.352
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Customs / Gate Staff",
+    "en": "Walk right behind Row H—just show your passport, original tax invoices, and the unopened items for inspection before dropping your luggage.",
+    "zh": "就在 H 岛后面——托运行李前请出示护照、原始税票和未拆封商品查验。",
+    "start_sec": 8.688,
+    "end_sec": 17.52
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Got the stamp! Once I pass immigration, where do I collect the cash refund?",
+    "zh": "盖好章了！过了边检安检后，我去哪里领退税现金？",
+    "start_sec": 17.856,
+    "end_sec": 22.416
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Customs / Gate Staff",
+    "en": "Look for the VAT Refund counter near Gate D1 to D4—you can receive Thai baht cash right there.",
+    "zh": "找靠近 D1 到 D4 登机口的 VAT Refund 退税柜台，当场就能领泰铢现金。",
+    "start_sec": 22.752,
+    "end_sec": 29.256
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "(Voice note to clients) Hey everyone, I'm at Bangkok airport boarding for home now! Huge thank-you across Manila, Ho Chi Minh City, and Bangkok—let's kick off our next steps on Monday!",
+    "zh": "（给三城客户发语音）大家好，我现在已经在曼谷机场准备登机回国啦！特别感谢马尼拉、胡志明市和曼谷各位的热情接待——咱们下周一正式推进下一步！",
+    "start_sec": 29.592,
+    "end_sec": 41.088
+  }
+]

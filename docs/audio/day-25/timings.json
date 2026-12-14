@@ -1,0 +1,42 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Hi Sarah, calling ahead with a quick update—the expressway just flooded due to heavy rain, and my ETA jumped to 2:25.",
+    "zh": "嗨 Sarah，提前打个电话同步一下——刚下暴雨高架积水，我的预计到达时间跳到了 2 点 25。",
+    "start_sec": 0.0,
+    "end_sec": 8.064
+  },
+  {
+    "speaker": "client",
+    "speaker_label": "Client Lead",
+    "en": "Oh no, sorry to hear you're stuck in that downpour! Our VP has another meeting at 3:15, so it might get tight.",
+    "zh": "天哪，被困在大雨里辛苦了！我们副总 3 点 15 还有另一场会，这样时间可能有点紧。",
+    "start_sec": 8.4,
+    "end_sec": 16.296
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "I completely understand. Would it help if I dial into Teams from the car at 2:00 sharp for the first 20 minutes while I'm en route?",
+    "zh": "完全理解。要不我 2 点整先在车上连进 Teams 视频，边走边先把前 20 分钟开了，这样帮得上忙吗？",
+    "start_sec": 16.632,
+    "end_sec": 23.784
+  },
+  {
+    "speaker": "client",
+    "speaker_label": "Client Lead",
+    "en": "Actually, that's a great idea! You can cover the overview online, and then join us in person by 2:30 for Q&A.",
+    "zh": "这主意太棒了！您先在线上过完概况，两点半一到现场正好进入问答。",
+    "start_sec": 24.12,
+    "end_sec": 32.064
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Perfect! Sending my live Grab ETA link now—see you on Teams in 20 minutes!",
+    "zh": "完美！我现在把 Grab 实时位置链接发您——20 分钟后 Teams 上见！",
+    "start_sec": 32.4,
+    "end_sec": 38.016
+  }
+]

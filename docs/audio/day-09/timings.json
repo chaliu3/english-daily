@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Hi, are you going to Silom? By meter, please?",
+    "zh": "您好，去是隆（Silom）吗？请问打表吗？",
+    "start_sec": 0.0,
+    "end_sec": 3.912
+  },
+  {
+    "speaker": "driver",
+    "speaker_label": "Taxi Driver",
+    "en": "Silom very jam now! Four hundred baht flat rate, okay?",
+    "zh": "现在去是隆很堵的！一口价 400 泰铢行吗？",
+    "start_sec": 4.248,
+    "end_sec": 9.96
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "No thanks, I only take a metered taxi. Let's use the meter, or I'll catch the next one.",
+    "zh": "不用了谢谢，我只坐打表车。咱们打表吧，不然我拦下一辆。",
+    "start_sec": 10.296,
+    "end_sec": 15.816
+  },
+  {
+    "speaker": "driver",
+    "speaker_label": "Taxi Driver",
+    "en": "Okay, okay, hop in—meter on. Highway or normal road?",
+    "zh": "好好，上车吧，给你打表。走高速还是普通路？",
+    "start_sec": 16.152,
+    "end_sec": 23.016
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Normal road is fine, thanks. Also, can I get a printed receipt when we arrive? I need it for my company expense.",
+    "zh": "走普通路就好，谢谢。另外到了能给我打印小票吗？我需要回公司报销。",
+    "start_sec": 23.352,
+    "end_sec": 30.792
+  },
+  {
+    "speaker": "driver",
+    "speaker_label": "Taxi Driver",
+    "en": "Sure, I can give you a receipt at the end.",
+    "zh": "没问题，下车时给你小票。",
+    "start_sec": 31.128,
+    "end_sec": 34.992
+  }
+]

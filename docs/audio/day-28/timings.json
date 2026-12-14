@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "manila",
+    "speaker_label": "Manila Contacts",
+    "en": "Welcome to NAIA Terminal 3! Please prepare your eTravel QR code and stay right at Bay 4 for your Grab pickup.",
+    "zh": "欢迎来到马尼拉 T3 航站楼！请备好 eTravel 二维码，就在 4 号上客位等您的 Grab 车。",
+    "start_sec": 0.0,
+    "end_sec": 8.88
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Thanks! Quick stop at the money changer first—could I break two hundred dollars with mostly 100-peso and 500-peso bills?",
+    "zh": "谢谢！先去换汇口停一下——能换 200 美元吗？麻烦多给 100 和 500 比索的钞票。",
+    "start_sec": 9.216,
+    "end_sec": 17.496
+  },
+  {
+    "speaker": "manila",
+    "speaker_label": "Manila Contacts",
+    "en": "(At BGC) Good afternoon, Sir! Kindly leave a valid ID at reception and tap your visitor pass on the left gate.",
+    "zh": "（在 BGC）下午好先生！麻烦在前台押一张有效证件，然后在左边闸机刷访客卡。",
+    "start_sec": 17.832,
+    "end_sec": 27.312
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Here's my company photo ID. Looking forward to meeting Marco's team—how's the boardroom setup looking?",
+    "zh": "这是我的公司带照片工牌。很期待见到 Marco 团队——大会议室设备都妥了吗？",
+    "start_sec": 27.648,
+    "end_sec": 33.432
+  },
+  {
+    "speaker": "manila",
+    "speaker_label": "Manila Contacts",
+    "en": "(After dinner) Sir, your bill is 4,850 pesos, service charge included. Paying in pesos or Chinese yuan on the card terminal?",
+    "zh": "（晚餐后）先生，您的账单共 4,850 比索，已含服务费。刷卡机选比索还是人民币？",
+    "start_sec": 33.768,
+    "end_sec": 45.408
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Philippine pesos, please! And could I get an Official Receipt with our company name for expenses?",
+    "zh": "请选菲律宾比索！另外能开一张带我们公司名称的正式收据（OR）用来报销吗？",
+    "start_sec": 45.744,
+    "end_sec": 51.576
+  }
+]

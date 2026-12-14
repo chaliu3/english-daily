@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "staff",
+    "speaker_label": "Service Staff",
+    "en": "Sawasdee kha, your courier package arrived at reception, fee is three hundred fifty baht, pickup before five-thirty.",
+    "zh": "萨瓦迪卡，您的快递件送到前台了，费用是 350 泰铢，请 5 点半前取。",
+    "start_sec": 0.0,
+    "end_sec": 8.016
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Just to confirm the amount—is that three-five-zero (350) baht, or three-one-five (315)?",
+    "zh": "再确认下金额——是三五零（350）泰铢，还是三一五（315）？",
+    "start_sec": 8.352,
+    "end_sec": 16.368
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Service Staff",
+    "en": "Three-five-zero, three hundred fifty! And your dinner table tonight is at seven-fifteen, not seven-fifty.",
+    "zh": "三五零，350！另外您今晚的晚餐订座是 7 点 15 分，不是 7 点 50。",
+    "start_sec": 16.704,
+    "end_sec": 24.792
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Got it—one-five past seven, 7:15 PM! Can I also send you our street address on WhatsApp so there's no mix-up?",
+    "zh": "收到——7 点 15（one-five）！方便在 WhatsApp 上发您街道地址吗，免得弄混？",
+    "start_sec": 25.128,
+    "end_sec": 32.616
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Service Staff",
+    "en": "Yes, sending text is much better. Also, please spell your last name for the reservation.",
+    "zh": "好的，发文字更清楚。另外麻烦拼一下您的姓氏用于登记订位。",
+    "start_sec": 32.952,
+    "end_sec": 40.344
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Sure, it's C-H-E-N—Charlie, Hotel, Echo, November.",
+    "zh": "好的，C-H-E-N——像 Charlie、Hotel、Echo、November 的首字母。",
+    "start_sec": 40.68,
+    "end_sec": 45.192
+  }
+]

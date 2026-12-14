@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "hcmc",
+    "speaker_label": "HCMC Partner / Driver",
+    "en": "Welcome to Ho Chi Minh City! Customs took a while? Let's head straight to the industrial park—takes about 55 minutes.",
+    "zh": "欢迎来到胡志明市！海关排队久吗？咱们直接去工业园吧——大概要 55 分钟。",
+    "start_sec": 0.0,
+    "end_sec": 10.848
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Not bad at all, around 25 minutes with my e-Visa printout. Thanks for picking me up—how's the new warehouse expansion going?",
+    "zh": "还挺快的，拿着电子签打印件大概 25 分钟就出来了。感谢来接——新仓扩建进展如何？",
+    "start_sec": 11.184,
+    "end_sec": 18.888
+  },
+  {
+    "speaker": "hcmc",
+    "speaker_label": "HCMC Partner / Driver",
+    "en": "Phase 2 will go live in Q2. Here at the gate, please register your name—we'll tour packaging first, then sit down with our supply chain head.",
+    "zh": "二期二季度上线。大门这儿请登记名字——我们先看包装区，然后和供应链负责人坐下聊。",
+    "start_sec": 19.224,
+    "end_sec": 30.624
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Sounds well planned. During the tour, could we check your cold-chain dock and barcode scanning workflow too?",
+    "zh": "安排很周到。参观时能顺便看看冷链月台和扫码入库流程吗？",
+    "start_sec": 30.96,
+    "end_sec": 37.128
+  },
+  {
+    "speaker": "hcmc",
+    "speaker_label": "HCMC Partner / Driver",
+    "en": "Sure! Later tonight, let's grab dinner in District 1—also, remember for taxis here, only use Grab, Mai Linh, or Vinasun.",
+    "zh": "当然！今晚咱们回第一郡吃饭——另外记住在这儿打车只坐 Grab、Mai Linh（绿车）或者 Vinasun（白车）。",
+    "start_sec": 37.464,
+    "end_sec": 49.488
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Good tip—I've got Grab ready and I always check the zeros on the 500k and 20k dong notes!",
+    "zh": "记牢了——我装了 Grab，而且付 50 万和 2 万盾纸币时我都会盯紧几个零！",
+    "start_sec": 49.824,
+    "end_sec": 56.544
+  }
+]

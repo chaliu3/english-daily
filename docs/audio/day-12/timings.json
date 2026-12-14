@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "server",
+    "speaker_label": "Server",
+    "en": "Good evening, table for two? Are you ready to order or would you like a few more minutes?",
+    "zh": "晚上好，两位吗？准备好点菜了吗，还是再看几分钟？",
+    "start_sec": 0.0,
+    "end_sec": 6.792
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "We're ready, thanks. What are your two most popular dishes here? Nothing too spicy, please.",
+    "zh": "可以点了谢谢。你们这儿最受欢迎的两道招牌菜是什么？麻烦别太辣。",
+    "start_sec": 7.128,
+    "end_sec": 13.392
+  },
+  {
+    "speaker": "server",
+    "speaker_label": "Server",
+    "en": "Our Pad Thai with prawns and the green curry chicken are house favorites. We can make them mild spicy.",
+    "zh": "鲜虾泰式炒河粉和青咖喱鸡是招牌，我们可以做成微辣。",
+    "start_sec": 13.728,
+    "end_sec": 21.168
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Great! My colleague is allergic to peanuts and shellfish, so could you leave peanuts out and swap the prawns for chicken?",
+    "zh": "太好了！不过我同事对花生和贝壳海鲜过敏，炒河粉能不加花生、把虾换成鸡肉吗？",
+    "start_sec": 21.504,
+    "end_sec": 28.104
+  },
+  {
+    "speaker": "server",
+    "speaker_label": "Server",
+    "en": "No problem at all—no peanuts, chicken Pad Thai, and mild green curry. Anything to drink?",
+    "zh": "完全没问题——不放花生鸡肉炒河粉、微辣青咖喱。喝点什么？",
+    "start_sec": 28.44,
+    "end_sec": 36.144
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Two bottles of still water, room temperature, no ice please. Oh, and no coriander on top if possible.",
+    "zh": "两瓶常温矿泉水，不要冰。还有如果可以，上面不要放香菜。",
+    "start_sec": 36.48,
+    "end_sec": 43.392
+  }
+]

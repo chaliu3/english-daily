@@ -1,0 +1,42 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Morning! I'd like to check out and store my suitcase until 4 PM. Could I get the company receipt emailed to me?",
+    "zh": "早上好！我要退房并把行李寄存到下午 4 点。公司抬头的发票能发我邮箱吗？",
+    "start_sec": 0.0,
+    "end_sec": 6.384
+  },
+  {
+    "speaker": "local",
+    "speaker_label": "Hotel / Driver / Server",
+    "en": "Done—we've sent the PDF invoice and released your card hold. Your Grab car is already waiting outside the gate.",
+    "zh": "搞定了——PDF 发票已发您邮箱，信用卡预授权也已解冻。您的 Grab 已经在门外等了。",
+    "start_sec": 6.72,
+    "end_sec": 15.384
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Hi driver, I'm going to District 1 for a quick lunch meeting. Please charge the toll directly to the Grab app if needed.",
+    "zh": "司机师傅您好，我去第一郡吃个工作简餐。如果需要走收费路段直接记入 Grab 账单就行。",
+    "start_sec": 15.72,
+    "end_sec": 22.44
+  },
+  {
+    "speaker": "local",
+    "speaker_label": "Hotel / Driver / Server",
+    "en": "No toll needed inside District 1, boss. We'll be there in twelve minutes.",
+    "zh": "第一郡市区里不用走收费路，老板，12 分钟就到。",
+    "start_sec": 22.776,
+    "end_sec": 29.544
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "At the restaurant: Two beef pho, mild spicy, no coriander on one bowl, and two iced black coffees with very little sugar—no condensed milk, please.",
+    "zh": "点餐时：两碗牛肉河粉，微辣，其中一碗不要香菜，外加两杯少糖冰黑咖——不要加炼乳谢谢。",
+    "start_sec": 29.88,
+    "end_sec": 40.008
+  }
+]

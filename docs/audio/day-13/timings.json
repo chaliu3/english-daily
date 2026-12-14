@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Excuse me, could we get the check, please? And I'd like to pay by credit card.",
+    "zh": "麻烦买单，我想刷信用卡。",
+    "start_sec": 0.0,
+    "end_sec": 5.088
+  },
+  {
+    "speaker": "cashier",
+    "speaker_label": "Server / Cashier",
+    "en": "Here is your bill. Please note that the ten percent service charge and seven percent VAT are already included.",
+    "zh": "这是您的账单。请注意里面已经包含了 10% 的服务费和 7% 的增值税。",
+    "start_sec": 5.424,
+    "end_sec": 13.104
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Got it, thank you. Oh, the terminal is asking me to choose between Thai baht and Chinese yuan. Please select Thai baht.",
+    "zh": "明白了谢谢。对了，POS 机屏幕让我在泰铢和人民币之间选。请选择泰铢结算。",
+    "start_sec": 13.44,
+    "end_sec": 21.072
+  },
+  {
+    "speaker": "cashier",
+    "speaker_label": "Server / Cashier",
+    "en": "Sure, local currency—Thai baht. Could you tap your card or enter your PIN?",
+    "zh": "好的，按本地货币泰铢结算。请刷卡或输入密码。",
+    "start_sec": 21.408,
+    "end_sec": 27.624
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "All set. Could I also get an itemized receipt with the restaurant's tax info for reimbursement?",
+    "zh": "刷好了。方便给我一张带餐厅税号的明细收据用来报销吗？",
+    "start_sec": 27.96,
+    "end_sec": 33.216
+  },
+  {
+    "speaker": "cashier",
+    "speaker_label": "Server / Cashier",
+    "en": "Certainly, both the merchant slip and the tax receipt are right here.",
+    "zh": "当然，刷卡单和正式税票都在这里。",
+    "start_sec": 33.552,
+    "end_sec": 38.016
+  }
+]

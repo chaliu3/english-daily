@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "driver",
+    "speaker_label": "Grab Driver",
+    "en": "Hello sir, I'm your Grab driver. Are you at the main lobby entrance or the side driveway?",
+    "zh": "先生您好，我是您的 Grab 司机。您在正门大堂还是侧边车道？",
+    "start_sec": 0.0,
+    "end_sec": 6.456
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "I'm right at the main entrance under the glass canopy, wearing a white shirt. What's your plate number?",
+    "zh": "我就在正门玻璃雨棚下面，穿白衬衫。您的车牌号是多少？",
+    "start_sec": 6.792,
+    "end_sec": 12.288
+  },
+  {
+    "speaker": "driver",
+    "speaker_label": "Grab Driver",
+    "en": "Silver Toyota Vios, plate ending in 482. I'll be there in two minutes.",
+    "zh": "银色丰田威驰，车牌尾号 482。两分钟到。",
+    "start_sec": 12.624,
+    "end_sec": 19.488
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Great, see you shortly. By the way, I have a 10:30 meeting—should we take the expressway to save time?",
+    "zh": "好的一会儿见。对了，我 10:30 有个会，咱们是不是走收费高速更省时间？",
+    "start_sec": 19.824,
+    "end_sec": 26.232
+  },
+  {
+    "speaker": "driver",
+    "speaker_label": "Grab Driver",
+    "en": "Yes, taking the Skyway avoids three traffic lights. The toll fee is 45 pesos—is it okay if I add it to the Grab fare?",
+    "zh": "是的，走 Skyway 高架能避开三个红绿灯。过路费 45 比索，直接加到 Grab 账单里可以吗？",
+    "start_sec": 26.568,
+    "end_sec": 35.736
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Sure, please add the toll to the app. Also, could you turn the AC up a little bit?",
+    "zh": "可以，请直接加在 App 账单里。另外方便把空调调大一点吗？",
+    "start_sec": 36.072,
+    "end_sec": 41.376
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "exec",
+    "speaker_label": "VP Operations",
+    "en": "Before you wrap up your trip, what's the single biggest takeaway from visiting all three cities this week?",
+    "zh": "在您结束这次行程前，这周跑完三座城市最大的收获是什么？",
+    "start_sec": 0.0,
+    "end_sec": 6.24
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Seeing the local workflows firsthand—we spotted two easy wins in Manila and Bangkok that can save your teams four hours a week.",
+    "zh": "最大的收获是亲眼看到本地实际流程——我们在马尼拉和曼谷各发现两个马上就能落地的优化点，每周能帮团队省四小时。",
+    "start_sec": 6.576,
+    "end_sec": 14.232
+  },
+  {
+    "speaker": "exec",
+    "speaker_label": "VP Operations",
+    "en": "Love hearing 'easy wins.' How do you propose we stay on top of action items once you're back in China?",
+    "zh": "就喜欢听“速赢优化点”。等您回国后，咱们怎么保持跟进确保这些行动项不掉地上？",
+    "start_sec": 14.568,
+    "end_sec": 21.312
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "I'll share a simple tracker on Monday, and let's keep a 15-minute biweekly stand-up on Tuesdays—just enough to unblock any snags fast.",
+    "zh": "我周一发一份简洁追踪表过去，咱们每两周二开个 15 分钟短会——刚好能快速打通卡点又不占大家时间。",
+    "start_sec": 21.648,
+    "end_sec": 29.784
+  },
+  {
+    "speaker": "exec",
+    "speaker_label": "VP Operations",
+    "en": "Biweekly 15 minutes is ideal. Who should be our main day-to-day point of contact on your side?",
+    "zh": "两周一次 15 分钟很理想。你们这边日常对接主窗口是谁？",
+    "start_sec": 30.12,
+    "end_sec": 36.888
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "I'll remain your primary contact for the pilot, and Mei from our tech support team will join the shared WhatsApp group for daily questions.",
+    "zh": "试点期间我依然是主负责人，另外我们技术支持部的 Mei 会进微信/WhatsApp 共建群处理日常问题。",
+    "start_sec": 37.224,
+    "end_sec": 44.544
+  }
+]

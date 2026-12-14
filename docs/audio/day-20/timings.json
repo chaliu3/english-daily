@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "host",
+    "speaker_label": "Mr. Tuan (Host)",
+    "en": "Welcome again, Alex! Let's raise our glasses to a smooth partnership ahead. Cheers—or as we say here, Một hai ba, dô!",
+    "zh": "再次欢迎 Alex！咱们举杯祝合作顺利。干杯——用越南话来说就是 Một hai ba, dô（一二三干杯）！",
+    "start_sec": 0.0,
+    "end_sec": 12.432
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Cheers! Thank you so much for hosting such a wonderful dinner. And I love learning local toasts—Một hai ba, dô!",
+    "zh": "干杯！非常感谢盛情款待这顿丰盛晚餐。我也超爱学当地祝酒词——Một hai ba, dô！",
+    "start_sec": 12.768,
+    "end_sec": 20.136
+  },
+  {
+    "speaker": "host",
+    "speaker_label": "Mr. Tuan (Host)",
+    "en": "Haha, nice pronunciation! How are you finding Vietnamese food so far?",
+    "zh": "哈哈，发音很准！目前觉得越南菜怎么样？",
+    "start_sec": 20.472,
+    "end_sec": 27.336
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Honestly, I'm hooked on the fresh spring rolls and Vietnamese iced coffee—I've had two cups today already!",
+    "zh": "老实说我已经迷上鲜春卷和越南冰咖啡了——今天已经喝两杯了！",
+    "start_sec": 27.672,
+    "end_sec": 33.792
+  },
+  {
+    "speaker": "host",
+    "speaker_label": "Mr. Tuan (Host)",
+    "en": "Have another cold beer? No rush, drink at your own pace!",
+    "zh": "再来杯冰啤酒吗？不急，按自己的节奏喝！",
+    "start_sec": 34.128,
+    "end_sec": 40.128
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "I'll sip on this one slowly—I have an early flight to Bangkok tomorrow morning, so I want to stay sharp!",
+    "zh": "我慢慢喝这杯就好——明早还有早班机飞曼谷，得保持好状态！",
+    "start_sec": 40.464,
+    "end_sec": 46.56
+  }
+]

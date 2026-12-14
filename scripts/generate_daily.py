@@ -164,6 +164,11 @@ async def ensure_day_audio(day_data: dict[str, Any], audio_dir: Path, force: boo
     timings_path = audio_dir / "timings.json"
     dialogue_mp3 = audio_dir / "dialogue.mp3"
     speakers_meta = day_data["listening"].get("speakers", {})
+    sem = asyncio.Semaphore(4)
+
+    async def limited(coro):
+        async with sem:
+            return await coro
 
     # 1. Module 1 Dialogue (multi-speaker stitched MP3 + turn timings)
     if dialogue_mp3.exists() and dialogue_mp3.stat().st_size > 512 and timings_path.exists() and not force:
@@ -174,8 +179,11 @@ async def ensure_day_audio(day_data: dict[str, Any], audio_dir: Path, force: boo
         cursor = 0.0
         dlg_list = day_data["listening"]["dialogue"]
 
-        for idx, turn in enumerate(dlg_list):
-            raw = await synthesize_bytes(turn["en"], turn["voice"], rate="+0%")
+        raw_turns = await asyncio.gather(
+            *[limited(synthesize_bytes(turn["en"], turn["voice"], rate="+0%")) for turn in dlg_list]
+        )
+
+        for idx, (turn, raw) in enumerate(zip(dlg_list, raw_turns)):
             clean_bytes, hdr, frame_len, dur = parse_mp3_info(raw)
             if not clean_bytes:
                 raise RuntimeError(f"Failed parsing MP3 frames on day {day_data['day']} turn {idx}")
@@ -208,35 +216,43 @@ async def ensure_day_audio(day_data: dict[str, Any], audio_dir: Path, force: boo
         timings_path.write_text(json.dumps(turns_out, ensure_ascii=False, indent=2), encoding="utf-8")
         logger.info("Synthesized dialogue: %s (%.1fs, %d turns)", dialogue_mp3.relative_to(BASE_DIR), cursor, len(turns_out))
 
-    # 2. Module 2 Phrases
+    # 2-4. Module 2 Phrases, Module 3 Shadowing & QR, Module 4 Accent Drill (bounded concurrency)
+    clip_tasks = []
     for p in day_data["phrases"]:
-        await ensure_clip(audio_dir / f"phrase_{p['id']}.mp3", p["en"], p["voice"], force=force, logger=logger)
+        clip_tasks.append(limited(ensure_clip(audio_dir / f"phrase_{p['id']}.mp3", p["en"], p["voice"], force=force, logger=logger)))
 
-    # 3. Module 3 Shadowing & Quick Response
     for s in day_data["speaking"]["shadowing"]:
-        await ensure_clip(audio_dir / f"shadow_{s['id']}.mp3", s["en"], s["voice"], force=force, logger=logger)
+        clip_tasks.append(limited(ensure_clip(audio_dir / f"shadow_{s['id']}.mp3", s["en"], s["voice"], force=force, logger=logger)))
 
     for qr in day_data["speaking"]["quick_response"]:
-        await ensure_clip(audio_dir / f"qr_{qr['id']}_prompt.mp3", qr["prompt_en"], qr["voice"], force=force, logger=logger)
-        await ensure_clip(
-            audio_dir / f"qr_{qr['id']}_ans.mp3",
-            qr["recommended_answer_en"],
-            "en-US-AndrewNeural",
-            force=force,
-            logger=logger,
+        clip_tasks.append(limited(ensure_clip(audio_dir / f"qr_{qr['id']}_prompt.mp3", qr["prompt_en"], qr["voice"], force=force, logger=logger)))
+        clip_tasks.append(
+            limited(
+                ensure_clip(
+                    audio_dir / f"qr_{qr['id']}_ans.mp3",
+                    qr["recommended_answer_en"],
+                    "en-US-AndrewNeural",
+                    force=force,
+                    logger=logger,
+                )
+            )
         )
 
-    # 4. Module 4 Accent Drill
     for ac in day_data["accent_drill"]:
-        await ensure_clip(
-            audio_dir / f"accent_{ac['id']}.mp3",
-            ac["en"],
-            ac["voice"],
-            rate=ac.get("rate", "+0%"),
-            force=force,
-            logger=logger,
+        clip_tasks.append(
+            limited(
+                ensure_clip(
+                    audio_dir / f"accent_{ac['id']}.mp3",
+                    ac["en"],
+                    ac["voice"],
+                    rate=ac.get("rate", "+0%"),
+                    force=force,
+                    logger=logger,
+                )
+            )
         )
 
+    await asyncio.gather(*clip_tasks)
     return turns_out
 
 
@@ -320,11 +336,16 @@ async def run_generation(args: argparse.Namespace) -> None:
     today_dt = datetime.now().date()
     today_str = today_dt.isoformat()
 
+    elapsed = (today_dt - start_dt).days + 1
+    recommended_day_num = max(1, min(total_days, elapsed))
+    unlock_all = bool(config.get("unlock_all", False))
+
     if args.unlock_days is not None:
         unlocked_count = max(1, min(total_days, args.unlock_days))
+    elif unlock_all:
+        unlocked_count = total_days
     else:
-        elapsed = (today_dt - start_dt).days + 1
-        unlocked_count = max(1, min(total_days, elapsed))
+        unlocked_count = recommended_day_num
 
     logger.info("Running generator for %s | start_date=%s | unlocking Day 1..%d", today_str, start_dt, unlocked_count)
 
@@ -356,6 +377,8 @@ async def run_generation(args: argparse.Namespace) -> None:
     )
     asset_version = today_str.replace("-", "") + "_" + str(unlocked_count)
 
+    recommended_day = unlocked_days[min(recommended_day_num, len(unlocked_days)) - 1] if unlocked_days else None
+
     # Render index.html
     index_tpl = env.get_template("index.html.j2")
     index_html = index_tpl.render(
@@ -363,6 +386,8 @@ async def run_generation(args: argparse.Namespace) -> None:
         total_days=total_days,
         unlocked_days=unlocked_days,
         latest_day=unlocked_days[-1] if unlocked_days else None,
+        recommended_day=recommended_day,
+        unlock_all=unlock_all,
         remaining_days=max(0, total_days - len(unlocked_days)),
         today_str=today_str,
         asset_version=asset_version,
@@ -382,6 +407,7 @@ async def run_generation(args: argparse.Namespace) -> None:
             day=day_item,
             total_days=total_days,
             unlocked_days=unlocked_days,
+            unlock_all=unlock_all,
             prev_day=prev_day,
             next_day=next_day,
             dialogue_turns=turns,

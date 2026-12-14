@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "partner",
+    "speaker_label": "Partner Director",
+    "en": "Given rising local labor costs, we'd need a 12% bump in service fees, plus exclusive rights for the first 12 months.",
+    "zh": "考虑到本地人工成本上涨，我们需要把服务费上调 12%，外加头 12 个月的独家代理权。",
+    "start_sec": 0.0,
+    "end_sec": 8.088
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "I totally see your point on local cost pressures, and we really value working with your team.",
+    "zh": "我非常理解本地成本压力，而且我们也很看重和贵团队的合作。",
+    "start_sec": 8.424,
+    "end_sec": 13.704
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "That said, a 12% jump right now is quite steep for our budget, and our management policy doesn't allow exclusivity during a pilot stage.",
+    "zh": "不过话虽如此，12% 的涨幅对我们当前预算来说偏高了，而且公司制度也不允许在试点阶段签独家。",
+    "start_sec": 14.04,
+    "end_sec": 22.656
+  },
+  {
+    "speaker": "partner",
+    "speaker_label": "Partner Director",
+    "en": "So are you saying exclusivity is completely off the table?",
+    "zh": "所以您是说独家代理完全没得谈了吗？",
+    "start_sec": 22.992,
+    "end_sec": 27.024
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Not permanently—what if we tie exclusivity to hitting a Q2 volume target, and see if we can meet halfway at 5% on the fee after reviewing the breakdown?",
+    "zh": "不是永久不谈——要不这样：咱们把独家和二季度销量达标挂钩，至于服务费，我回去看下成本明细后再看看能不能折中控制在 5% 左右？",
+    "start_sec": 27.36,
+    "end_sec": 36.552
+  },
+  {
+    "speaker": "partner",
+    "speaker_label": "Partner Director",
+    "en": "That's a fair counterproposal. Send us the numbers early next week and let's keep talking.",
+    "zh": "这是个挺合理的折中方案。下周初把测算发来，咱们继续往下谈。",
+    "start_sec": 36.888,
+    "end_sec": 43.176
+  }
+]

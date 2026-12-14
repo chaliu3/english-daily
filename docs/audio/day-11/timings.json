@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Hi, I'm checking out of Room 1208. Could I review my itemized bill first?",
+    "zh": "您好，我办理 1208 退房。可以先看一下明细账单吗？",
+    "start_sec": 0.0,
+    "end_sec": 5.136
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Front Desk",
+    "en": "Of course, here is your folio. You have four room nights plus one express laundry charge from yesterday.",
+    "zh": "当然，这是您的账单明细。包含四晚房费以及昨天的一笔加急洗衣费。",
+    "start_sec": 5.472,
+    "end_sec": 13.68
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Wait—there's a minibar charge for sparkling water here, but I didn't touch the minibar.",
+    "zh": "等一下——上面有一笔迷你吧苏打水的费用，但我根本没动过迷你吧。",
+    "start_sec": 14.016,
+    "end_sec": 19.416
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Front Desk",
+    "en": "My apologies, let me remove that right away. Would you like the official receipt under your personal name or your company?",
+    "zh": "非常抱歉，我马上帮您去掉。正式发票要开您个人名字还是公司抬头？",
+    "start_sec": 19.752,
+    "end_sec": 28.44
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Under my company name, please—here's our billing info and tax ID on my phone. Could you email me a PDF copy too?",
+    "zh": "请开公司抬头，我手机上有开票名称和税号。能顺便把 PDF 电子版发我邮箱吗？",
+    "start_sec": 28.776,
+    "end_sec": 36.456
+  },
+  {
+    "speaker": "staff",
+    "speaker_label": "Front Desk",
+    "en": "Sure! Also, please hold onto this luggage claim ticket if you're picking up your bag after your meeting.",
+    "zh": "好的！另外如果您开完会再来取寄存行李，请收好这张行李寄存牌。",
+    "start_sec": 36.792,
+    "end_sec": 44.568
+  }
+]

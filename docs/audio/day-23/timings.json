@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "director",
+    "speaker_label": "Ken (Regional Director)",
+    "en": "Hey Alex! Quick one—tomorrow's 9:30 briefing, can you cut the intro short and spend more time on pricing and local support?",
+    "zh": "嗨 Alex！快说两句——明早 9 点半的简报，开场介绍能不能剪短点，多讲点报价和本地售后支持？",
+    "start_sec": 0.0,
+    "end_sec": 9.936
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Definitely, I can trim the company slides to two minutes and dive right into pricing and local SLAs.",
+    "zh": "没问题，我把公司介绍精简到两分钟，直接切入报价和本地服务响应指标。",
+    "start_sec": 10.272,
+    "end_sec": 16.44
+  },
+  {
+    "speaker": "director",
+    "speaker_label": "Ken (Regional Director)",
+    "en": "Steady! Also hor, our CFO prefers seeing total landed cost—don't leave out customs duties or last-mile delivery.",
+    "zh": "稳妥！另外呢，我们 CFO 更想看含税落地总价——别漏掉关税和最后一公里配送费。",
+    "start_sec": 16.776,
+    "end_sec": 26.808
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Great tip! I'll add a landed-cost summary slide tonight so there are no surprises.",
+    "zh": "太好的提醒！我今晚就加一页落地总价汇总表，保证透明没盲区。",
+    "start_sec": 27.144,
+    "end_sec": 32.112
+  },
+  {
+    "speaker": "director",
+    "speaker_label": "Ken (Regional Director)",
+    "en": "Can! Drop me the updated deck tonight via WhatsApp, then tomorrow we go early for kopi downstairs.",
+    "zh": "妥！今晚把新版 PPT 通过 WhatsApp 发我，明天早点到楼下先喝杯咖啡。",
+    "start_sec": 32.448,
+    "end_sec": 40.656
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "You got it—deck will hit your WhatsApp by 8 PM, and see you at 9 downstairs!",
+    "zh": "包在我身上——晚上 8 点前发您 WhatsApp，明早 9 点楼下见！",
+    "start_sec": 40.992,
+    "end_sec": 46.368
+  }
+]

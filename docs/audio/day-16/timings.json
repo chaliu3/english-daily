@@ -1,0 +1,42 @@
+[
+  {
+    "speaker": "client",
+    "speaker_label": "Minh (Client)",
+    "en": "Everyone's here now—would you like to briefly introduce yourself and kick off the discussion?",
+    "zh": "大家都齐了——方便先简单介绍一下您自己并开个头吗？",
+    "start_sec": 0.0,
+    "end_sec": 6.096
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Sure! Hi everyone, I'm Alex, leading regional business development and key accounts at our headquarters.",
+    "zh": "好的！大家好，我是 Alex，负责总部这边的区域业务拓展和大客户管理。",
+    "start_sec": 6.432,
+    "end_sec": 13.152
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "In short, we help manufacturing and retail clients across Asia cut logistics lead times and streamline cross-border supply chains.",
+    "zh": "简单来说，我们主要帮助亚洲各地的制造和零售客户缩短物流交付周期、理顺跨境供应链。",
+    "start_sec": 13.488,
+    "end_sec": 21.504
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "I flew down this week for three goals: understand your Q1 pain points, walk through your current workflow, and explore a small pilot together.",
+    "zh": "我这周专程飞来有三个目标：了解贵司 Q1 的痛点、看看现有的业务流程，并探讨共同推进一个轻量试点项目。",
+    "start_sec": 21.84,
+    "end_sec": 30.096
+  },
+  {
+    "speaker": "client",
+    "speaker_label": "Minh (Client)",
+    "en": "Very clear. A small pilot sounds smart before we commit to a full rollout. Let's start with our current bottlenecks.",
+    "zh": "非常清晰。先做个小试点再全面铺开很稳妥。那我们先从目前的卡点讲起吧。",
+    "start_sec": 30.432,
+    "end_sec": 39.984
+  }
+]

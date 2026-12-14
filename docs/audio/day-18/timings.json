@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "manager",
+    "speaker_label": "Plant Manager",
+    "en": "Before we step onto the production floor, please put on this safety vest and hairnet. Stay inside the green walkway lines.",
+    "zh": "进生产车间前请穿上这件反光安全背心和防尘帽，全程走在绿色通道标线内。",
+    "start_sec": 0.0,
+    "end_sec": 9.192
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Got it, safety first! By the way, is photography allowed here, or would you prefer no photos inside the workshop?",
+    "zh": "明白，安全第一！对了，这里允许拍照吗，还是车间内部不便拍？",
+    "start_sec": 9.528,
+    "end_sec": 16.776
+  },
+  {
+    "speaker": "manager",
+    "speaker_label": "Plant Manager",
+    "en": "Wide shots of the warehouse are fine, just no close-ups of the automated testing machines, please.",
+    "zh": "拍仓库全景没问题，请不要近拍自动化测试设备就行。",
+    "start_sec": 17.112,
+    "end_sec": 24.312
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Completely understood—I won't take photos of the equipment. What's your current daily capacity on Line 2, and how many shifts do you run?",
+    "zh": "完全理解——我不拍设备。2 号线目前的日产能是多少？一天跑几班倒？",
+    "start_sec": 24.648,
+    "end_sec": 32.448
+  },
+  {
+    "speaker": "manager",
+    "speaker_label": "Plant Manager",
+    "en": "Line 2 runs two shifts a day, putting out roughly 3,500 units daily, with room to add a third shift during peak season.",
+    "zh": "2 号线跑两班倒，日产大约 3,500 件，旺季时还有空间加开第三班。",
+    "start_sec": 32.784,
+    "end_sec": 42.648
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Impressive setup! And how do you handle final quality inspection before packing?",
+    "zh": "配置很扎实！包装前成品终检是怎么把控的？",
+    "start_sec": 42.984,
+    "end_sec": 47.736
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "officer",
+    "speaker_label": "Airport Staff / Host",
+    "en": "Welcome to Manila! Here is your passport back—baggage claim is straight ahead on Carousel 2.",
+    "zh": "欢迎来到马尼拉！护照还给您，行李转盘直走 2 号台。",
+    "start_sec": 0.0,
+    "end_sec": 7.392
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Thanks so much! Excuse me, is the Globe SIM booth open right past the customs exit?",
+    "zh": "非常感谢！请问出海关大门后，Globe 电话卡柜台现在开着吗？",
+    "start_sec": 7.728,
+    "end_sec": 13.296
+  },
+  {
+    "speaker": "officer",
+    "speaker_label": "Airport Staff / Host",
+    "en": "Yes, both Globe and Smart booths are open 24 hours on your right, right next to the money changer.",
+    "zh": "开着，Globe 和 Smart 柜台都是 24 小时营业，就在您右手边，紧挨着换汇点。",
+    "start_sec": 13.632,
+    "end_sec": 21.36
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Hi Carla, sorry for the late ping—our flight landed 40 minutes behind schedule, and I'm grabbing my bag now.",
+    "zh": "嗨 Carla，抱歉这么晚才发消息——航班晚点了 40 分钟刚落地，我现在去拿行李。",
+    "start_sec": 21.696,
+    "end_sec": 28.68
+  },
+  {
+    "speaker": "officer",
+    "speaker_label": "Airport Staff / Host",
+    "en": "No problem at all! Our driver is waiting at Bay 5 outside Arrival. Take your time and we'll push the kickoff to 2:30 PM.",
+    "zh": "完全没关系！我们的司机在到达大厅外 5 号停车位等您。不着急，我们把下午开场会推迟到两点半。",
+    "start_sec": 29.016,
+    "end_sec": 39.072
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "That works great—see you at 2:30 at your BGC office!",
+    "zh": "太好了，两点半在你们 BGC 办公室见！",
+    "start_sec": 39.408,
+    "end_sec": 43.488
+  }
+]

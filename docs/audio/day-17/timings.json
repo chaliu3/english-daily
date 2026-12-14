@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "partner",
+    "speaker_label": "Somchai (PM)",
+    "en": "So if we confirm the PO by next Wednesday, we need the first batch in Bangkok before the 25th, net 45 days after delivery.",
+    "zh": "如果下周三前确认采购单，我们需要第一批货在 25 号前到曼谷，货到后 45 天账期结算。",
+    "start_sec": 0.0,
+    "end_sec": 9.672
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Sorry, could I pause you right there just to make sure I got the numbers right? Did you say net 45 days after delivery, or after invoice date?",
+    "zh": "抱歉先打断一下确保我没记错数字——您刚说的是收货后 45 天账期，还是开票日后 45 天？",
+    "start_sec": 10.008,
+    "end_sec": 18.312
+  },
+  {
+    "speaker": "partner",
+    "speaker_label": "Somchai (PM)",
+    "en": "Net 45 days from the invoice date, once our warehouse signs the delivery note.",
+    "zh": "从开票日起算 45 天，前提是我们仓库签收送货单之后。",
+    "start_sec": 18.648,
+    "end_sec": 24.72
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Got it, thank you. Also, the connection got slightly unclear when you mentioned customs clearance—do you handle local import clearance, or do we?",
+    "zh": "明白了谢谢。另外刚说到清关这块我没太听清——本地进口清关是贵司负责，还是我们这边包？",
+    "start_sec": 25.056,
+    "end_sec": 34.224
+  },
+  {
+    "speaker": "partner",
+    "speaker_label": "Somchai (PM)",
+    "en": "We handle local import clearance through our broker, as long as you send the packing list three days ahead.",
+    "zh": "我们通过自己的清关行处理本地进口清关，只要你们提前三天把装箱单发来就行。",
+    "start_sec": 34.56,
+    "end_sec": 41.664
+  },
+  {
+    "speaker": "traveler",
+    "speaker_label": "You",
+    "en": "Perfect—so just to recap: PO next Wednesday, first batch before the 25th, your broker clears customs, and net 45 from invoice. Did I miss anything?",
+    "zh": "太好了——我复述总结一下：下周三出 PO，25 号前首批到货，贵司清关行清关，开票后 45 天付款。我有没有漏掉什么？",
+    "start_sec": 42.0,
+    "end_sec": 52.728
+  }
+]

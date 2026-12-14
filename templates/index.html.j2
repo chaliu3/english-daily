@@ -13,9 +13,10 @@
         🌏 30 天出行英语训练营
         <span class="nav-sub">马尼拉 · 胡志明市 · 曼谷（每日 15 分钟）</span>
       </div>
-      {% if latest_day %}
-      <a class="nav-btn" href="days/day-{{ '%02d' % latest_day.day }}.html" style="background:var(--primary);color:#fff;border-color:var(--primary);">
-        今日 Day {{ '%02d' % latest_day.day }} →
+      {% set hero_target = recommended_day if unlock_all else latest_day %}
+      {% if hero_target %}
+      <a class="nav-btn" href="days/day-{{ '%02d' % hero_target.day }}.html" style="background:var(--primary);color:#fff;border-color:var(--primary);">
+        {% if unlock_all %}建议 Day {{ '%02d' % hero_target.day }}{% else %}今日 Day {{ '%02d' % hero_target.day }}{% endif %} →
       </a>
       {% endif %}
     </div>
@@ -29,7 +30,9 @@
     <section class="card hero-card">
       <div class="badges">
         <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">📅 更新至 {{ today_str }}</span>
-        <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">每日 10:00 自动解锁</span>
+        <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">
+          {% if remaining_days == 0 %}全套 30 天已全部解锁{% else %}每日 10:00 自动解锁{% endif %}
+        </span>
       </div>
       <h1 class="hero-title">1 月中旬东南亚差旅实战备战</h1>
       <p class="muted" style="margin:0;font-size:13.5px;">兼顾日用生存与客户拜访、园区考察、餐叙沟通</p>
@@ -55,26 +58,36 @@
     </section>
 
     <div class="filter-row">
-      <button type="button" class="filter-chip active" data-filter="all">全部已解锁 ({{ unlocked_days|length }})</button>
+      <button type="button" class="filter-chip active" data-filter="all">全部 ({{ unlocked_days|length }})</button>
       <button type="button" class="filter-chip" data-filter="pending">未打卡</button>
       <button type="button" class="filter-chip" data-filter="done">已打卡</button>
+      {% if unlock_all %}
+      <button type="button" class="filter-chip" data-filter="week1">第1周·入境</button>
+      <button type="button" class="filter-chip" data-filter="week2">第2周·吃住行</button>
+      <button type="button" class="filter-chip" data-filter="week3">第3周·商务</button>
+      <button type="button" class="filter-chip" data-filter="week4">第4周·脱敏串演</button>
+      {% else %}
       <button type="button" class="filter-chip" data-filter="daily">🏠 日用</button>
       <button type="button" class="filter-chip" data-filter="business">💼 商用</button>
+      {% endif %}
       <button type="button" class="filter-chip" data-filter="favorites">⭐ 我的收藏</button>
     </div>
 
     <section id="days-list">
-      {% for item in unlocked_days|reverse %}
-      <a class="day-card {% if latest_day and item.day == latest_day.day %}today-highlight{% endif %}"
+      {% set display_days = unlocked_days if unlock_all else (unlocked_days|reverse) %}
+      {% set highlight_day = recommended_day if unlock_all else latest_day %}
+      {% for item in display_days %}
+      <a class="day-card {% if highlight_day and item.day == highlight_day.day %}today-highlight{% endif %}"
          href="days/day-{{ '%02d' % item.day }}.html"
          data-day="{{ item.day }}"
+         data-week="{{ item.week }}"
          data-category="{{ item.category }}"
          data-done="0">
         <div class="day-card-top">
           <span class="day-num">
             Day {{ '%02d' % item.day }} · {{ item.unlock_date }}
-            {% if latest_day and item.day == latest_day.day %}
-            <span class="badge badge-accent" style="margin-left:4px;">最新</span>
+            {% if highlight_day and item.day == highlight_day.day %}
+            <span class="badge badge-accent" style="margin-left:4px;">{% if unlock_all %}今日建议{% else %}最新{% endif %}</span>
             {% endif %}
           </span>
           <span class="badge badge-pending js-status-badge">待训练</span>
