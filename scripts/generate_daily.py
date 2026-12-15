@@ -293,6 +293,7 @@ def git_commit_and_push(config: dict[str, Any], unlocked_count: int, today_str: 
 
     env = os.environ.copy()
     env["GIT_TERMINAL_PROMPT"] = "0"
+    no_window = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
     check_remote = subprocess.run(
         [git_bin, "remote", "get-url", remote_name],
@@ -300,28 +301,31 @@ def git_commit_and_push(config: dict[str, Any], unlocked_count: int, today_str: 
         capture_output=True,
         text=True,
         env=env,
+        creationflags=no_window,
     )
     if check_remote.returncode != 0:
         logger.warning("Git remote '%s' is not configured; skipping auto-push.", remote_name)
         return
 
-    subprocess.run([git_bin, "add", "-A"], cwd=BASE_DIR, check=True, env=env)
-    diff_check = subprocess.run([git_bin, "diff", "--cached", "--quiet"], cwd=BASE_DIR, env=env)
+    subprocess.run([git_bin, "add", "-A"], cwd=BASE_DIR, check=True, capture_output=True, text=True, env=env, creationflags=no_window)
+    diff_check = subprocess.run([git_bin, "diff", "--cached", "--quiet"], cwd=BASE_DIR, capture_output=True, text=True, env=env, creationflags=no_window)
     if diff_check.returncode == 0:
         logger.info("No git changes to commit.")
-        return
+    else:
+        msg = f"chore: update daily English training Day {unlocked_count:02d} ({today_str})"
+        subprocess.run([git_bin, "commit", "-m", msg], cwd=BASE_DIR, check=True, capture_output=True, text=True, env=env, creationflags=no_window)
 
-    msg = f"chore: update daily English training Day {unlocked_count:02d} ({today_str})"
-    subprocess.run([git_bin, "commit", "-m", msg], cwd=BASE_DIR, check=True, env=env)
     push_res = subprocess.run(
         [git_bin, "push", remote_name, branch_name],
         cwd=BASE_DIR,
         capture_output=True,
         text=True,
         env=env,
+        creationflags=no_window,
     )
     if push_res.returncode != 0:
-        logger.error("git push failed: %s", push_res.stderr.strip())
+        err_msg = (push_res.stderr or push_res.stdout).strip()
+        logger.error("git push failed: %s", err_msg)
     else:
         logger.info("Successfully pushed updates to %s/%s.", remote_name, branch_name)
 
