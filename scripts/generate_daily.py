@@ -4,6 +4,7 @@ import json
 import logging
 import os
 import shutil
+import socket
 import subprocess
 import sys
 from datetime import datetime, date
@@ -278,6 +279,45 @@ def find_git_executable() -> str | None:
     return None
 
 
+def apply_windows_proxy_env(env: dict[str, str]) -> None:
+    """Propagate active Windows system proxy to git subprocesses when reachable."""
+    if env.get("HTTPS_PROXY") or env.get("https_proxy"):
+        return
+    try:
+        import winreg
+
+        with winreg.OpenKey(
+            winreg.HKEY_CURRENT_USER,
+            r"Software\Microsoft\Windows\CurrentVersion\Internet Settings",
+        ) as key:
+            enabled, _ = winreg.QueryValueEx(key, "ProxyEnable")
+            server, _ = winreg.QueryValueEx(key, "ProxyServer")
+    except OSError:
+        return
+
+    if not enabled or not server:
+        return
+
+    proxy_addr = str(server).strip()
+    if "=" in proxy_addr:
+        parts = dict(item.split("=", 1) for item in proxy_addr.split(";") if "=" in item)
+        proxy_addr = parts.get("https") or parts.get("http") or ""
+    proxy_addr = proxy_addr.removeprefix("http://").removeprefix("https://").strip()
+    if ":" not in proxy_addr:
+        return
+
+    host, port_str = proxy_addr.rsplit(":", 1)
+    try:
+        with socket.create_connection((host, int(port_str)), timeout=0.4):
+            pass
+    except OSError:
+        return
+
+    proxy_url = f"http://{proxy_addr}"
+    env["HTTP_PROXY"] = proxy_url
+    env["HTTPS_PROXY"] = proxy_url
+
+
 def git_commit_and_push(config: dict[str, Any], unlocked_count: int, today_str: str, logger: logging.Logger) -> None:
     git_bin = find_git_executable()
     if not git_bin:
@@ -293,6 +333,7 @@ def git_commit_and_push(config: dict[str, Any], unlocked_count: int, today_str: 
 
     env = os.environ.copy()
     env["GIT_TERMINAL_PROMPT"] = "0"
+    apply_windows_proxy_env(env)
     no_window = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
     check_remote = subprocess.run(
