@@ -198,6 +198,7 @@
     if (!root) return;
 
     const basePath = root.dataset.basePath || "";
+    const unlockAll = root.dataset.unlockAll === "1";
     const totalDays = Number(root.dataset.totalDays || 30);
     const unlockedCount = Number(root.dataset.unlockedCount || 0);
     const cards = Array.from(document.querySelectorAll(".day-card"));
@@ -206,25 +207,47 @@
       const completedMap = getCompleted();
       const favs = getFavorites();
       let doneUnlocked = 0;
+      let nextDayNum = null;
 
       cards.forEach((card) => {
         const d = card.dataset.day;
         const badge = card.querySelector(".js-status-badge");
+        const nextBadge = card.querySelector(".js-next-badge");
         if (completedMap[d]) {
           doneUnlocked += 1;
           card.dataset.done = "1";
+          card.classList.remove("today-highlight");
+          if (nextBadge) nextBadge.classList.add("hidden");
           if (badge) {
             badge.className = "badge badge-done js-status-badge";
             badge.textContent = "✅ 已打卡";
           }
         } else {
           card.dataset.done = "0";
+          if (nextDayNum === null) nextDayNum = Number(d);
+          if (unlockAll) {
+            const isNext = Number(d) === nextDayNum;
+            card.classList.toggle("today-highlight", isNext);
+            if (nextBadge) nextBadge.classList.toggle("hidden", !isNext);
+          }
           if (badge) {
             badge.className = "badge badge-pending js-status-badge";
             badge.textContent = "待训练";
           }
         }
       });
+
+      const heroCta = document.getElementById("hero-cta-btn");
+      if (heroCta && unlockAll) {
+        if (nextDayNum !== null) {
+          const dStr = String(nextDayNum).padStart(2, "0");
+          heroCta.href = "days/day-" + dStr + ".html";
+          heroCta.textContent = "继续 Day " + dStr + " →";
+        } else {
+          heroCta.href = "days/day-01.html";
+          heroCta.textContent = "已全部完成 ✓";
+        }
+      }
 
       const totalDone = Object.keys(completedMap).length;
       const elCompleted = document.getElementById("stat-completed");

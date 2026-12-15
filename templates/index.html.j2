@@ -15,8 +15,8 @@
       </div>
       {% set hero_target = recommended_day if unlock_all else latest_day %}
       {% if hero_target %}
-      <a class="nav-btn" href="days/day-{{ '%02d' % hero_target.day }}.html" style="background:var(--primary);color:#fff;border-color:var(--primary);">
-        {% if unlock_all %}建议 Day {{ '%02d' % hero_target.day }}{% else %}今日 Day {{ '%02d' % hero_target.day }}{% endif %} →
+      <a class="nav-btn" id="hero-cta-btn" href="days/day-{{ '%02d' % hero_target.day }}.html" style="background:var(--primary);color:#fff;border-color:var(--primary);">
+        {% if unlock_all %}继续 Day {{ '%02d' % hero_target.day }}{% else %}今日 Day {{ '%02d' % hero_target.day }}{% endif %} →
       </a>
       {% endif %}
     </div>
@@ -24,12 +24,15 @@
 
   <main class="container" id="index-root"
         data-base-path=""
+        data-unlock-all="{{ '1' if unlock_all else '0' }}"
         data-total-days="{{ total_days }}"
         data-unlocked-count="{{ unlocked_days|length }}">
 
     <section class="card hero-card">
       <div class="badges">
-        <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">📅 更新至 {{ today_str }}</span>
+        <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">
+          {% if unlock_all %}🎯 30 天全量就绪 · 本地自动追踪进度{% else %}📅 更新至 {{ today_str }}{% endif %}
+        </span>
         <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">
           {% if remaining_days == 0 %}全套 30 天已全部解锁{% else %}每日 10:00 自动解锁{% endif %}
         </span>
@@ -86,8 +89,10 @@
         <div class="day-card-top">
           <span class="day-num">
             Day {{ '%02d' % item.day }} · {{ item.unlock_date }}
-            {% if highlight_day and item.day == highlight_day.day %}
-            <span class="badge badge-accent" style="margin-left:4px;">{% if unlock_all %}今日建议{% else %}最新{% endif %}</span>
+            {% if unlock_all %}
+            <span class="badge badge-accent hidden js-next-badge" style="margin-left:4px;">下一课</span>
+            {% elif highlight_day and item.day == highlight_day.day %}
+            <span class="badge badge-accent" style="margin-left:4px;">最新</span>
             {% endif %}
           </span>
           <span class="badge badge-pending js-status-badge">待训练</span>
